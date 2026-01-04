@@ -1,0 +1,13 @@
+Video URL:
+https://spe3cial222.github.io/player/?list=https://raw.githubusercontent.com/spe3cial222/7e5b3a6bf89668e8/refs/heads/master/github_master.m3u8
+
+Embed Code:
+<iframe src="https://spe3cial222.github.io/player/?list=https://raw.githubusercontent.com/spe3cial222/7e5b3a6bf89668e8/refs/heads/master/github_master.m3u8" width="800" height="450" frameborder="0" allowfullscreen></iframe>
+
+Thumbnail URL:
+https://i.ibb.co/8nptT4NG/Toonworld4all-May-I-Ask-for-One-Final-Thing-S01-E04-1080p-HEVC-10bit-WEB-DL-Multi-Audio-ESub-thumbn.jpg
+
+Subtitles:
+  - eng (English Signs): https://pub-02a3a857ed68473582dbf7ab469a3932.r2.dev/subtitles/3f10043beecc7d6e_eng_0.ass
+  - eng (English Dubtitle): https://pub-02a3a857ed68473582dbf7ab469a3932.r2.dev/subtitles/3e649190ade91319_eng_1.ass
+  - eng (English): https://pub-02a3a857ed68473582dbf7ab469a3932.r2.dev/subtitles/2405fe33d18bfaa6_eng_2.ass
